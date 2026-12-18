@@ -1923,6 +1923,41 @@
     }
   </style>
 
+
+  <style id="venue-map-style">
+    .venue-map {
+      width: 100%;
+      margin: 22px auto 0;
+      border: 1px solid #d4c19a;
+      padding: 6px;
+      background: #fffdf8;
+      box-shadow: 0 10px 28px rgba(113, 91, 53, .10);
+    }
+
+    .venue-map iframe {
+      display: block;
+      width: 100%;
+      height: 340px;
+      border: 0;
+    }
+
+    .venue-map-link {
+      display: inline-block;
+      margin-top: 14px;
+      color: #80643b;
+      font: 11px 'Noto Sans JP', sans-serif;
+      letter-spacing: .06em;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    @media (max-width: 650px) {
+      .venue-map iframe {
+        height: 280px;
+      }
+    }
+  </style>
+
 </head>
 
 <body>
@@ -2016,6 +2051,20 @@
           <div class="detail-label" data-i18n="venueLabel">VENUE</div>
           <div class="detail-value">No(5),Kanbe Village, Twantay,Yangon.</div>
           <div class="detail-value small" data-i18n="venueNote">We look forward to welcoming you.</div>
+          <div class="venue-map">
+            <iframe
+              src="https://www.google.com/maps?q=P254%2BHGH%2C%20Payagi%2C%20Myanmar&output=embed"
+              title="Wedding venue map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <a class="venue-map-link"
+             href="https://www.google.com/maps/search/?api=1&query=P254%2BHGH%2C%20Payagi%2C%20Myanmar"
+             target="_blank" rel="noopener noreferrer">
+            Open in Google Maps ↗
+          </a>
         </div>
       </div>
     </div>
