@@ -1784,7 +1784,10 @@
       }
 
       .main-photo:nth-child(3) {
-        display: none
+        display: block;
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: min(72%, 280px)
       }
     }
   </style>
